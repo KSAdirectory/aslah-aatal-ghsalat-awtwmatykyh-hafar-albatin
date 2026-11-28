@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ksadirectory.github.io/aslah-aatal-ghsalat-awtwmatykyh-hafar-albatin/sitemap.xml
